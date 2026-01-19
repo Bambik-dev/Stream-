@@ -16,7 +16,8 @@ async function loadData() {
 }
 
 function openStream() {
-  window.open("https://kick.com/exampleChannel", "_blank");
+  window.open("https://kick.com/dziki-mefix", "_blank");
 }
 
 loadData();
+
